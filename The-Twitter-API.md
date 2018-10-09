@@ -2,15 +2,15 @@ The Twitter Developer Platform provides the tools you need to build products wit
 
 ## With Twitter API, You Can
 
-# Search Tweets
+### Search Tweets
 
 Use the Search API to find historical Tweets.
 
-# Filter realtime Tweets
+### Filter realtime Tweets
 
 Get only the Tweets you need by using advanced filtering tools with the realtime streaming API.
 
-# Account Activity API
+### Account Activity API
 
 Have 15+ account activities delivered to you in realtime via a webhook connection.
 
