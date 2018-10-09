@@ -1,6 +1,4 @@
-## The Twitter API
-
-The Twitter Developer Platform provides the tools you need to build products with Twitter data, create advertising campaigns on Twitter, and build Twitter into your products. Our data products, Ads API, and publisher tools make it easier to get the most out of Twitter.
+The Twitter Developer Platform provides the tools you need to build products with Twitter data, create advertising campaigns on Twitter, and build Twitter into your products. Its data products, Ads API, and publisher tools make it easier to get the most out of Twitter.
 
 ## With Twitter API, You Can
 
