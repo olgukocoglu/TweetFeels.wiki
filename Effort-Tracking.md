@@ -11,3 +11,16 @@
 | Task | Duration | Type of Work |
 | --- | --- | --- |
 | Decide project subject | 2 hours | Research |
+
+## Week 3
+
+| Task | Duration | Type of Work |
+| --- | --- | --- |
+| Define project requirements | 2 hour | Planning |
+| Create a mockup for the project | 2 hour | Design |
+
+## Week 4
+
+| Task | Duration | Type of Work |
+| --- | --- | --- |
+| Study Django | 3 hour | Research |
