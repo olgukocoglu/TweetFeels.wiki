@@ -14,5 +14,4 @@
 5.2 The maximum number of tweets that can be fetched shall be 1.000.000.<br/>
 5.3 If the amount of tweets the account is mentioned does not exceed 1000, the analysis for the account shall be aborted and a message saying "There isn't enough tweets the account is mentioned to show healthy results." shall be displayed on the screen.<br/>
 5.4 The bar chart shall be consists of five labels on the indicator, each represents a feeling.<br/>
-5.5 The feelings indicator shows which feeling is close to how public feels about twitter account.<br/>
-5.6 Each label shall be able to display how many tweets that contains the feeling the label is representing has tweeted.<br/>
+5.5 Each label shall be able to display how many tweets that contains the feeling the label is representing has tweeted.<br/>
