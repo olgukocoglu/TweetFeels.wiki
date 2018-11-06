@@ -1,8 +1,8 @@
-## 1.Getting User Input<br/>
+### 1.Getting User Input<br/>
 1.1 User shall be able to get what public feels about a targeted account by giving targeted account name as input.<br/>
-## 2.Searching Tweets<br/>
+### 2.Searching Tweets<br/>
 1.2 The tweets that are targeted account has mentioned fetched from the twitter API.<br/>
-## 2.Analysing Tweets<br/>
+### 2.Analysing Tweets<br/>
 2. What other people feels about the targeted twitter account is showed to the user by a feelings indicator.<br/>
 3. There are five labels on the indicator, each represents a feeling. The labels are as ascending; hate, dislike, neutral, like, love.<br/>
 4. The feelings indicator shows which feeling is close to how public feels about twitter account.<br/>
