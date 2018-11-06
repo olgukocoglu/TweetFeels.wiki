@@ -3,7 +3,7 @@
 ### 2.Searching Tweets<br/>
 2.1 The tweets that target account has mentioned shall be fetched from the twitter API.<br/>
 ### 3.Analysing Tweets<br/>
-3.1 Each tweet that fetched from the twitter API shall be analysed using sentiment analysis.<br/>
+3.1 Each tweet that has fetched from the twitter API shall be analysed using sentiment analysis.<br/>
 3.2 Each analysis result shall be a string representing a feeling; hate, dislike, neutral, like, love.<br/>
 ### 4.Keeping Analysis Scores<br/>
 4.1 Analysis scores shall be saved in a data object called feeling data object.<br/>
