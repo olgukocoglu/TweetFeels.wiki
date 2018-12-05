@@ -24,3 +24,36 @@
 | Task | Duration | Type of Work |
 | --- | --- | --- |
 | Study Django | 3 hour | Research |
+
+## Week 5
+
+| Task | Duration | Type of Work |
+| --- | --- | --- |
+| Study Django | 3 hour | Research |
+
+## Week 6
+
+| Task | Duration | Type of Work |
+| --- | --- | --- |
+| Make mockups for the project | 2 hour | Design |
+
+## Week 7
+
+| Task | Duration | Type of Work |
+| --- | --- | --- |
+| Develop the homepage | 2 hour | Development |
+
+## Week 8
+
+| Task | Duration | Type of Work |
+| --- | --- | --- |
+| Research Tweepy | 1 hour | Research |
+| Get tweets from the twitter API | 2 hour | Design |
+
+## Week 9
+
+| Task | Duration | Type of Work |
+| --- | --- | --- |
+| Research Sentimental analysis libraries | 1 hour | Research |
+| Research textblob | 1 hour | Research |
+| Implement textblob to do sentimental analysis on tweets | 2 hour | Design |
