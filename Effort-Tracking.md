@@ -35,7 +35,7 @@
 
 | Task | Duration | Type of Work |
 | --- | --- | --- |
-| Make mockups for the project | 2 hour | Design |
+| Study Django | 3 hour | Research |
 
 ## Week 7
 
@@ -56,4 +56,12 @@
 | --- | --- | --- |
 | Research Sentimental analysis libraries | 1 hour | Research |
 | Research textblob | 1 hour | Research |
-| Implement textblob to do sentimental analysis on tweets | 2 hour | Design |
+| Implement textblob to do sentimental analysis on tweets | 2 hour | Development |
+
+## Week 10
+
+| Task | Duration | Type of Work |
+| --- | --- | --- |
+| Research django deployment | 1 hour | Research |
+| Research pythonanywhere| 1 hour | Research |
+| Deploy project to pythonanywhere | 1 hour | Deployment |
