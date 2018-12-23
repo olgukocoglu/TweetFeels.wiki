@@ -65,3 +65,25 @@
 | Research django deployment | 1 hour | Research |
 | Research pythonanywhere| 1 hour | Research |
 | Deploy project to pythonanywhere | 1 hour | Deployment |
+
+## Week 11
+
+| Task | Duration | Type of Work |
+| --- | --- | --- |
+| Research unit testing for django | 1 hour | Research |
+| Develop unit testing for the project | 3 hour | Development |
+
+## Week 12
+
+| Task | Duration | Type of Work |
+| --- | --- | --- |
+| Reasearch sentiment analysis APIs and libraries to get better analysis results | 2 hour | Research |
+| Organize API classes | 1 hour | Refactor |
+
+## Week 13
+
+| Task | Duration | Type of Work |
+| --- | --- | --- |
+| Add better responsiveness | 2 hour | Development |
+| Improve front-end of the app | 2 hour | Development |
+| Organize templates and statics | 1 hour | Refactor |
