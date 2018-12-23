@@ -81,8 +81,10 @@
 | Task | Duration | Type of Work |
 | --- | --- | --- |
 | Research unit testing for django | 1 hour | Research |
-| Develop unit testing for the project | 3 hours | Development |
-| Total | 4 hours |
+| Develop unit testing for the project | 2 hours | Development |
+| Research chart.js | 1 hour | Research |
+| Implement chart.js to the project and create a bar chart with the data | 2 hours | Development |
+| Total | 6 hours |
 
 ## Week 12
 
