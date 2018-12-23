@@ -97,6 +97,6 @@
 | Task | Duration | Type of Work |
 | --- | --- | --- |
 | Add better responsiveness | 2 hours | Development |
-| Improve front-end of the app | 2 hours | Development |
+| Improve the front-end side of the app | 2 hours | Development |
 | Organize templates and statics | 1 hour | Refactor |
 | Total | 5 hours |
