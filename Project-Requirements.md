@@ -1,17 +1,16 @@
 ### 1.Getting User Input<br/>
-1.1 User shall be able to get what public feels about a target account in form of a bar chart by giving target account name as input.<br/>
+1.1 User shall be able to get what public feels about a target query in form of a bar chart by giving target query as input.<br/>
 ### 2.Searching Tweets<br/>
-2.1 The tweets that target account has mentioned shall be fetched from the twitter API.<br/>
+2.1 The tweets that target query is included shall be fetched from the twitter API.<br/>
 ### 3.Analysing Tweets<br/>
 3.1 Each tweet that has fetched from the twitter API shall be analysed using sentiment analysis.<br/>
-3.2 Each analysis result shall be a string representing a feeling; hate, dislike, neutral, like or love.<br/>
-### 4.Keeping Analysis Scores<br/>
-4.1 Analysis scores shall be saved in a data object called feeling data object.<br/>
-4.2 Feeling data object shall be consisted of five feeling columns that are named; hate, dislike, neutral, like and love.<br/>
-4.3 Each analysis result shall be saved by adding a point to a column in the feeling data object according to the result.<br/>
+3.2 Sentiment score shall be the number of tweets that is related to that sentiment.<br/>
+3.4 Sentiment data array shall be an array which contains 3 different sentiment's score; liked, neutral or disliked.<br/>
+3.5 Each analysis result shall be one point to add to the related sentiment's score.<br/>
 ### 5.Displaying Results to User<br/>
-5.1 The results shall be displayed to user in form of a bar chart after all or the maximum number of tweets that target account has mentioned are analysed and the results are saved.<br/>
-5.2 The maximum number of tweets that can be fetched shall be 1.000.000.<br/>
-5.3 If the amount of tweets the account is mentioned does not exceed 1000, the analysis for the account shall be aborted and a message saying "There isn't enough tweets the account is mentioned to show healthy results." shall be displayed on the screen.<br/>
-5.4 The bar chart shall be consisted of five label, each represents a feeling.<br/>
-5.5 Each label shall be able to display how many tweets that contains the feeling the label is representing has tweeted.<br/>
+5.1 The maximum number of tweets that can be fetched shall be 1000.<br/>
+5.2 The minimum number of tweets that must be fetched shall be 5000.<br/>
+5.3 The results shall be displayed to user in form of a bar chart after all or the maximum number of tweets that target account has mentioned are analysed.<br/>
+5.4 If the number of tweets are below the minimum number of tweets, there shall be an error message displayed on the screen saying "There are not enough tweets to get accurate results from the analysis for this query."<br/>
+5.5 The bar chart shall be consisted of 3 labels, each represents a sentiment.<br/>
+5.6 Each label shall be able to display it's tweet count and the percentage of the it's tweet count to the total tweet count.<br/>
