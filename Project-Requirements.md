@@ -1,5 +1,6 @@
 ### 1.Getting User Input<br/>
-1.1 User shall be able to get what public feels about a target query in form of a bar chart by giving target query as input.<br/>
+1.1 User shall be able to get what public feels about a target query in form of a bar chart.<br/>
+1.2 User shall be able to type the target query as input.<br/>
 ### 2.Searching Tweets<br/>
 2.1 The tweets that target query is included shall be fetched from the twitter API.<br/>
 ### 3.Analysing Tweets<br/>
