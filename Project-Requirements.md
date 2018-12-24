@@ -2,7 +2,8 @@
 1.1 User shall be able to get sentiment analysis of a target query in form of a bar chart.<br/>
 1.2 User shall be able to type the target query as input.<br/>
 ### 2.Searching Tweets<br/>
-2.1 The tweets that target query is included shall be fetched from the twitter API.<br/>
+2.1 The API shall find the tweets that is contain the target query.<br/>
+2.1 The tweets shall be fetched from the twitter API.<br/>
 ### 3.Analysing Tweets<br/>
 3.1 Each tweet that has fetched from the twitter API shall be analysed using sentiment analysis.<br/>
 3.2 Sentiment score shall be the number of tweets that is related to that sentiment.<br/>
