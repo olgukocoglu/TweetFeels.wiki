@@ -1,0 +1,1 @@
+Textblob is a text processing library for python language. It is used in this project to analyse tweet texts and make examine if it has a negative, neutral or positive meaning.
