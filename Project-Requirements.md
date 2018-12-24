@@ -6,9 +6,10 @@
 2.1 The tweets shall be fetched from the twitter API.<br/>
 ### 3.Analysing Tweets<br/>
 3.1 Each tweet that has fetched from the twitter API shall be analysed using sentiment analysis.<br/>
-3.2 Sentiment score shall be the number of tweets that is related to that sentiment.<br/>
-3.4 Sentiment data array shall be an array which contains 3 different sentiment's score; liked, neutral or disliked.<br/>
-3.5 Each analysis result shall be one point to add to the related sentiment's score.<br/>
+3.2 Each tweet analysis result shall be one point to add to the related sentiment's score.<br/>
+3.3 A sentiment score shall be the number of tweets that is related to that sentiment.<br/>
+3.4 The Sentiment data array shall be an array which contains 3 different sentiment's score; liked, neutral or disliked.<br/>
+
 ### 5.Displaying Results to User<br/>
 
 5.1 The results shall be displayed to user in form of a bar chart after all or the maximum number of tweets that target account has mentioned are analysed.<br/>
