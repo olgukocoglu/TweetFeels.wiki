@@ -1,4 +1,5 @@
 ### 1.Getting User Input<br/>
+## Functional Requirements<br/>
 1.1 User shall be able to get sentiment analysis of a target query in form of a bar chart.<br/>
 1.2 User shall be able to type the target query as input.<br/>
 ### 2.Searching Tweets<br/>
