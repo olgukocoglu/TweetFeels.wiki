@@ -2,7 +2,7 @@ The Twitter API lets you do anything that you can do using twitter. It is used a
 
 ### Tweet object
 
-An example of a tweet object is showed below.
+An example of a tweet object is shown below.
 
 ```
 {
