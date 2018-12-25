@@ -1,1 +1,1 @@
-Tweepy
+Tweepy is a python library to make interactions with the Twitter API easier. It is used in this project for authenticating to the Twitter API and searching the tweets that contain a specific query with the Twitter API.
