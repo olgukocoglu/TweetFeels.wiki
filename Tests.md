@@ -1,7 +1,7 @@
-### Unit Tests
+### Unit Test
 Unit tests created for this project are in the tests.py by folder at the TweetFeelsApp directory. Unit tests can be applied to the project with "python manage.py test TweetFeelsApp" command.
 
-### Acceptance Tests
+### Acceptance Test
 
 Acceptance test results for this project can be found in the link below;
 
